@@ -6,6 +6,17 @@ include_in_header: true
 
 ## Changelog
 
+### **Version 1.4.0**
+
+What's New:
+
+* Added signing in with a 6-digit code from your email. If your email isn't verified yet, signing in with a code removes your password.
+* Added verifying your email with a 6-digit code right in the app, instead of a link
+* Added search to the products list
+* Added the price per unit to the entry form, updated as you type
+* Fixed unit prices under $1 showing as a fraction of a cent (0.15¢ instead of 15¢)
+* Fixed the app staying signed in after your session ended, which kept new entries from saving
+
 ### **Version 1.3.1**
 
 What's New:
