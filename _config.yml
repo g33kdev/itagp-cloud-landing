@@ -123,6 +123,7 @@ exclude:
   - LICENSE
   - README.md
   - CNAME
+  - AGENTS.md
   - docker-compose.yml
 
 collections:
